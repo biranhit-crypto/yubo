@@ -1,0 +1,2 @@
+# yubo
+weekly
